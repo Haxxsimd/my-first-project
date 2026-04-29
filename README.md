@@ -1,38 +1,38 @@
-# my-first-project
+- my-first-project
 Termux Setup Mall och GitHub osv.
 
 
-# 1. Ta bort zsh och alla dess konfigurationsfiler
+- 1. Ta bort zsh och alla dess konfigurationsfiler
 pkg remove zsh
 rm -rf ~/.zsh* ~/.oh-my-zsh
 
-# 2. Ta bort eventuella testpaket du inte behöver (exempel)
-# pkg remove nano git vim   # Ta bara bort det du inte vill ha i mallen
+- 2. Ta bort eventuella testpaket du inte behöver (exempel)
+- pkg remove nano git vim   - Ta bara bort det du inte vill ha i mallen
 
-# 3. Rensa bash-historiken (så den inte innehåller konstiga kommandon)
+- 3. Rensa bash-historiken (så den inte innehåller konstiga kommandon)
 history -c
 rm ~/.bash_history
 
-# 4. Återställ bashrc till original (om du ändrat det)
+- 4. Återställ bashrc till original (om du ändrat det)
 cp /data/data/com.termux/files/usr/etc/bash.bashrc ~/.bashrc
 
-# Ge först lagringstillstånd om du inte redan gjort det
+- Ge först lagringstillstånd om du inte redan gjort det
 termux-setup-storage
 
-# Skapa backup (den här blir mycket mindre nu!)
+- Skapa backup (den här blir mycket mindre nu!)
 tar -zcvf /sdcard/Download/termux-clean-backup.tar.gz -C /data/data/com.termux/files ./home ./usr
 
-# Kolla storleken (borde vara under 50 MB om du inte installerat mycket)
+- Kolla storleken (borde vara under 50 MB om du inte installerat mycket)
 ls -lh /sdcard/Download/termux-clean-backup.tar.gz
 
-# Kika innehållet (borde bara visa basics)
+- Kika innehållet (borde bara visa basics)
 tar -tzvf /sdcard/Download/termux-clean-backup.tar.gz | head -20
 
 
 
 
-### 📱 Getting Started on Android
-### 1. **Set Up Termux Properly**
+--- 📱 Getting Started on Android
+--- 1. **Set Up Termux Properly**
 - Install **Termux** from F-Droid (not Google Play—it's outdated)
 
 - Install **Termux:Styling** for better terminal experience
@@ -43,7 +43,7 @@ tar -tzvf /sdcard/Download/termux-clean-backup.tar.gz | head -20
   pkg install git curl wget nano
   ```
 
-### 2. **Choose Your Project Type**
+--- 2. **Choose Your Project Type**
 Since you're limited to Android, pick projects that work well in Termux:
 
 **✅ Good Starter Projects:**
@@ -60,23 +60,23 @@ Since you're limited to Android, pick projects that work well in Termux:
 - Mobile apps (requires Android Studio)
 - Projects needing significant compute power
 
-### 3. **Install Development Tools**
+--- 3. **Install Development Tools**
 ```bash
-# Python
+- Python
 pkg install python python-pip
 
-# Node.js
+- Node.js
 pkg install nodejs
 
-# Git (already installed above)
+- Git (already installed above)
 git config --global user.name "YourName"
 git config --global user.email "youremail@example.com"
 
-# Text editor
-pkg install nano  # or vim if you prefer
+- Text editor
+pkg install nano  - or vim if you prefer
 ```
 
-### 4. **Create Your First GitHub Project**
+--- 4. **Create Your First GitHub Project**
 
 **On GitHub.com:**
 1. Sign in to GitHub
@@ -87,29 +87,29 @@ pkg install nano  # or vim if you prefer
 
 **In Termux:**
 ```bash
-# Clone it
+- Clone it
 git clone https://github.com/YourUsername/my-first-termux-project.git
 cd my-first-termux-project
 
-# Create a file
-echo "# My Project" > README.md
-nano README.md  # Edit it
+- Create a file
+echo "- My Project" > README.md
+nano README.md  - Edit it
 
-# Add and commit
+- Add and commit
 git add .
 git commit -m "Initial commit - first project on Termux"
 git push
 ```
 
-### 5. **Project Ideas for Your Situation**
+--- 5. **Project Ideas for Your Situation**
 
 Since you have **rooted + regular Android phones**, consider:
 
 1. **Device Manager Script** - Monitor phone status, battery, storage
    ```bash
-   # Check device stats via adb
-   adb shell getprop ro.build.version.release  # Android version
-   adb shell dumpsys battery  # Battery info
+   - Check device stats via adb
+   adb shell getprop ro.build.version.release  - Android version
+   adb shell dumpsys battery  - Battery info
    ```
 
 2. **Network Automation** - Scripts to manage WiFi, hotspot, connectivity
@@ -123,7 +123,7 @@ Since you have **rooted + regular Android phones**, consider:
    - JavaScript: Simple calculator, timer, converter
    - Bash: System monitor, log analyzer
 
-### 6. **Using GitHub Features**
+--- 6. **Using GitHub Features**
 
 Once you have a repo:
 - **README.md** - Explain what your project does
@@ -132,32 +132,32 @@ Once you have a repo:
 - **Branches** - Create `dev` branch for experimentation
 - **Commits** - Make small, meaningful commits with clear messages
 
-### 7. **Recommended Workflow**
+--- 7. **Recommended Workflow**
 
 ```bash
-# Create a branch for features
+- Create a branch for features
 git checkout -b feature/my-new-feature
 
-# Make changes
+- Make changes
 nano myfile.py
-python myfile.py  # Test it
+python myfile.py  - Test it
 
-# Commit and push
+- Commit and push
 git add myfile.py
 git commit -m "Add feature: description here"
 git push origin feature/my-new-feature
 
-# Go to GitHub and create a Pull Request
-# Then merge it to main when ready
+- Go to GitHub and create a Pull Request
+- Then merge it to main when ready
 ```
 
-### 8. **Learning Resources**
+--- 8. **Learning Resources**
 - **GitHub Guides**: https://guides.github.com/
 - **Git in Termux**: `pkg install git-doc` then `man git`
 - **Termux Wiki**: https://wiki.termux.com/
 - **Markdown**: Learn to write good READMEs
 
-## 💡 Quick Win: Your First Real Project
+-- 💡 Quick Win: Your First Real Project
 
 Start **super simple**:
 1. Create a repo: `my-phone-scripts`
@@ -166,7 +166,7 @@ Start **super simple**:
 4. Commit and push
 5. **Done!** You have a GitHub project
 
-## ⚠️ Limitations to Know
+-- ⚠️ Limitations to Know
 
 - **No heavy compilation** (Rust, C++, large Java projects)
 - **Limited RAM/Storage** for big projects
